@@ -1,10 +1,10 @@
-#V.2
+#V:0.2
 
 Improvements
 * Added logging of output
 * Added gui checklist
 
-#V.1
+#V:0.1
 
 Improvements:
 * Added macchanger
